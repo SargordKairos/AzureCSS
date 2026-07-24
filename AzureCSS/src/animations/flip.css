@@ -1,0 +1,105 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Flip Animation
+==========================================*/
+@keyframes az-flip-x{
+
+    0%{
+
+        transform:perspective(600px) rotateX(0deg);
+
+    }
+
+    100%{
+
+        transform:perspective(600px) rotateX(360deg);
+
+    }
+
+}
+
+@keyframes az-flip-y{
+
+    0%{
+
+        transform:perspective(600px) rotateY(0deg);
+
+    }
+
+    100%{
+
+        transform:perspective(600px) rotateY(360deg);
+
+    }
+
+}
+.az-flip-x{
+
+    backface-visibility:hidden;
+
+    transform-style:preserve-3d;
+
+    animation:
+        az-flip-x
+        .8s
+        ease;
+
+}
+.az-flip-y{
+
+    backface-visibility:hidden;
+
+    transform-style:preserve-3d;
+
+    animation:
+        az-flip-y
+        .8s
+        ease;
+
+}
+.az-flip-x-infinite{
+
+    animation:
+        az-flip-x
+        1.5s
+        linear
+        infinite;
+
+}
+
+.az-flip-y-infinite{
+
+    animation:
+        az-flip-y
+        1.5s
+        linear
+        infinite;
+
+}
+.az-hover-flip-x{
+
+    transform-style:preserve-3d;
+
+    transition:transform .6s;
+
+}
+
+.az-hover-flip-x:hover{
+
+    transform:rotateX(180deg);
+
+}
+.az-hover-flip-y{
+
+    transform-style:preserve-3d;
+
+    transition:transform .6s;
+
+}
+
+.az-hover-flip-y:hover{
+
+    transform:rotateY(180deg);
+
+}

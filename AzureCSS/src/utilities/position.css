@@ -1,0 +1,199 @@
+/*=========================================
+            Azure CSS v1.0
+
+         Position Utilities
+==========================================*/
+.az-static{
+
+    position:static;
+
+}
+
+.az-relative{
+
+    position:relative;
+
+}
+
+.az-absolute{
+
+    position:absolute;
+
+}
+
+.az-fixed{
+
+    position:fixed;
+
+}
+
+.az-sticky{
+
+    position:sticky;
+
+}
+.az-top-0{
+
+    top:0;
+
+}
+
+.az-top-25{
+
+    top:25%;
+
+}
+
+.az-top-50{
+
+    top:50%;
+
+}
+
+.az-top-75{
+
+    top:75%;
+
+}
+
+.az-top-100{
+
+    top:100%;
+
+}
+.az-bottom-0{
+
+    bottom:0;
+
+}
+
+.az-bottom-50{
+
+    bottom:50%;
+
+}
+
+.az-bottom-100{
+
+    bottom:100%;
+
+}
+.az-left-0{
+
+    left:0;
+
+}
+
+.az-left-50{
+
+    left:50%;
+
+}
+
+.az-left-100{
+
+    left:100%;
+
+}
+.az-right-0{
+
+    right:0;
+
+}
+
+.az-right-50{
+
+    right:50%;
+
+}
+
+.az-right-100{
+
+    right:100%;
+
+}
+.az-center-absolute{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+}
+.az-inset-0{
+
+    inset:0;
+
+}
+
+.az-inset-auto{
+
+    inset:auto;
+
+}
+.az-z-0{
+
+    z-index:0;
+
+}
+
+.az-z-1{
+
+    z-index:1;
+
+}
+
+.az-z-10{
+
+    z-index:10;
+
+}
+
+.az-z-100{
+
+    z-index:100;
+
+}
+
+.az-z-max{
+
+    z-index:9999;
+
+}
+.az-float-left{
+
+    float:left;
+
+}
+
+.az-float-right{
+
+    float:right;
+
+}
+
+.az-float-none{
+
+    float:none;
+
+}
+.az-clear-left{
+
+    clear:left;
+
+}
+
+.az-clear-right{
+
+    clear:right;
+
+}
+
+.az-clear-both{
+
+    clear:both;
+
+}

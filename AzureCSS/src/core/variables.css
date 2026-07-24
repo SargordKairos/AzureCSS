@@ -1,0 +1,135 @@
+/*=========================================
+            Azure CSS v1.0
+
+              Variables
+==========================================*/
+
+:root{
+
+    /*==================================
+                Colors
+    ==================================*/
+
+    --az-primary:#2B2D42;
+
+    --az-secondary:#8D99AE;
+
+    --az-accent:#C9A227;
+
+    --az-success:#2ECC79;
+
+    --az-danger:#E74C3C;
+
+    --az-warning:#F39C12;
+
+    --az-info:#3498DB;
+
+    /*==================================
+                Surface
+    ==================================*/
+
+    --az-background:#F7F8FA;
+
+    --az-surface:#FFFFFF;
+
+    --az-border:#E5E7EB;
+
+    /*==================================
+                  Text
+    ==================================*/
+
+    --az-text:#1F2937;
+
+    --az-text-muted:#6B7280;
+
+    --az-white:#FFFFFF;
+
+    --az-black:#000000;
+
+    /*==================================
+                Typography
+    ==================================*/
+
+    --az-font-family:
+
+        "Vazirmatn",
+
+        Tahoma,
+
+        sans-serif;
+
+    --az-font-display:48px;
+
+    --az-font-h1:40px;
+
+    --az-font-h2:32px;
+
+    --az-font-h3:24px;
+
+    --az-font-body:16px;
+
+    --az-font-small:14px;
+
+    /*==================================
+                Radius
+    ==================================*/
+
+    --az-radius-sm:6px;
+
+    --az-radius-md:12px;
+
+    --az-radius-lg:20px;
+
+    --az-radius-round:999px;
+
+    /*==================================
+                Shadows
+    ==================================*/
+
+    --az-shadow-sm:
+
+        0 2px 8px rgba(0,0,0,.08);
+
+    --az-shadow-md:
+
+        0 8px 24px rgba(0,0,0,.12);
+
+    --az-shadow-lg:
+
+        0 20px 40px rgba(0,0,0,.18);
+
+    /*==================================
+                Spacing
+    ==================================*/
+
+    --az-space-1:4px;
+
+    --az-space-2:8px;
+
+    --az-space-3:16px;
+
+    --az-space-4:24px;
+
+    --az-space-5:32px;
+
+    --az-space-6:48px;
+
+    --az-space-7:64px;
+
+    --az-space-8:96px;
+
+    /*==================================
+              Container
+    ==================================*/
+
+    --az-container:1320px;
+
+    /*==================================
+              Transition
+    ==================================*/
+
+    --az-transition:
+
+        all .25s ease;
+
+}

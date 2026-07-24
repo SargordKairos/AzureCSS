@@ -1,0 +1,129 @@
+/*=========================================
+            Azure CSS v1.0
+
+           Divider Layout
+==========================================*/
+.az-divider{
+
+    width:100%;
+    height:1px;
+
+    background:var(--az-border);
+
+    margin:16px 0;
+
+}
+.az-divider-sm{
+
+    height:1px;
+
+}
+
+.az-divider-md{
+
+    height:2px;
+
+}
+
+.az-divider-lg{
+
+    height:4px;
+
+}
+.az-divider-primary{
+
+    background:var(--az-primary);
+
+}
+
+.az-divider-accent{
+
+    background:var(--az-accent);
+
+}
+
+.az-divider-success{
+
+    background:var(--az-success);
+
+}
+
+.az-divider-danger{
+
+    background:var(--az-danger);
+
+}
+
+.az-divider-warning{
+
+    background:var(--az-warning);
+
+}
+
+.az-divider-info{
+
+    background:var(--az-info);
+
+}
+.az-divider-vertical{
+
+    width:1px;
+
+    height:100%;
+
+    background:var(--az-border);
+
+    display:inline-block;
+
+    margin:0 16px;
+
+}
+.az-divider-dashed{
+
+    border-top:2px dashed var(--az-border);
+
+    background:none;
+
+    height:0;
+
+}
+.az-divider-dotted{
+
+    border-top:2px dotted var(--az-border);
+
+    background:none;
+
+    height:0;
+
+}
+.az-divider-gradient{
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        var(--az-border),
+        transparent
+    );
+
+}
+.az-divider-text{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+.az-divider-text::before,
+.az-divider-text::after{
+
+    content:"";
+
+    flex:1;
+
+    height:1px;
+
+    background:var(--az-border);
+
+}

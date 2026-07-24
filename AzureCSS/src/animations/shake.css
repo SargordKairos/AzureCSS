@@ -1,0 +1,123 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Shake Animation
+==========================================*/
+@keyframes az-shake{
+
+    0%{
+
+        transform:translateX(0);
+
+    }
+
+    10%{
+
+        transform:translateX(-8px);
+
+    }
+
+    20%{
+
+        transform:translateX(8px);
+
+    }
+
+    30%{
+
+        transform:translateX(-8px);
+
+    }
+
+    40%{
+
+        transform:translateX(8px);
+
+    }
+
+    50%{
+
+        transform:translateX(-6px);
+
+    }
+
+    60%{
+
+        transform:translateX(6px);
+
+    }
+
+    70%{
+
+        transform:translateX(-4px);
+
+    }
+
+    80%{
+
+        transform:translateX(4px);
+
+    }
+
+    90%{
+
+        transform:translateX(-2px);
+
+    }
+
+    100%{
+
+        transform:translateX(0);
+
+    }
+
+}
+.az-shake{
+
+    animation:
+        az-shake
+        .6s
+        ease;
+
+}
+.az-shake-infinite{
+
+    animation:
+        az-shake
+        1s
+        ease-in-out
+        infinite;
+
+}
+.az-shake-slow{
+
+    animation:
+        az-shake
+        1.4s
+        ease;
+
+}
+.az-shake-fast{
+
+    animation:
+        az-shake
+        .35s
+        ease;
+
+}
+.az-hover-shake:hover{
+
+    animation:
+        az-shake
+        .5s
+        ease;
+
+}
+.az-click-shake:active{
+
+    animation:
+        az-shake
+        .25s
+        ease;
+
+}

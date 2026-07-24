@@ -1,0 +1,26 @@
+/*=========================================
+            Azure CSS v1.0
+
+              Functions
+==========================================*/
+
+/*
+    Azure CSS Core uses pure CSS.
+
+    Reserved for future:
+
+    • SCSS Functions
+    • Color helpers
+    • Size helpers
+    • Math helpers
+    • Plugin API
+
+    Example (Future SCSS):
+
+    @function rem($px){
+
+        @return calc($px / 16) * 1rem;
+
+    }
+
+*/

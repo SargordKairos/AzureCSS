@@ -1,0 +1,116 @@
+/*=========================================
+            Azure CSS v1.0
+
+         Opacity Utilities
+==========================================*/
+.az-opacity-0{
+
+    opacity:0;
+
+}
+
+.az-opacity-5{
+
+    opacity:.05;
+
+}
+
+.az-opacity-10{
+
+    opacity:.10;
+
+}
+
+.az-opacity-20{
+
+    opacity:.20;
+
+}
+
+.az-opacity-25{
+
+    opacity:.25;
+
+}
+
+.az-opacity-30{
+
+    opacity:.30;
+
+}
+
+.az-opacity-40{
+
+    opacity:.40;
+
+}
+
+.az-opacity-50{
+
+    opacity:.50;
+
+}
+
+.az-opacity-60{
+
+    opacity:.60;
+
+}
+
+.az-opacity-70{
+
+    opacity:.70;
+
+}
+
+.az-opacity-75{
+
+    opacity:.75;
+
+}
+
+.az-opacity-80{
+
+    opacity:.80;
+
+}
+
+.az-opacity-90{
+
+    opacity:.90;
+
+}
+
+.az-opacity-95{
+
+    opacity:.95;
+
+}
+
+.az-opacity-100{
+
+    opacity:1;
+
+}
+.az-hover-opacity-50:hover{
+
+    opacity:.5;
+
+}
+
+.az-hover-opacity-75:hover{
+
+    opacity:.75;
+
+}
+
+.az-hover-opacity-100:hover{
+
+    opacity:1;
+
+}
+.az-opacity-transition{
+
+    transition:opacity var(--az-transition);
+
+}

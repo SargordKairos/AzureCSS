@@ -1,0 +1,204 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Footer
+==========================================*/
+.az-footer{
+
+    width:100%;
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+    padding:var(--az-space-7) 0;
+
+}
+.az-footer-container{
+
+    max-width:var(--az-container);
+
+    margin:0 auto;
+
+    padding:0 var(--az-space-3);
+
+}
+.az-footer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:var(--az-space-5);
+
+}
+.az-footer-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--az-space-3);
+
+}
+.az-footer-title{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:var(--az-white);
+
+}
+.az-footer-text{
+
+    color:rgba(255,255,255,.75);
+
+    line-height:2;
+
+}
+.az-footer-link{
+
+    color:rgba(255,255,255,.75);
+
+    transition:var(--az-transition);
+
+}
+
+.az-footer-link:hover{
+
+    color:var(--az-accent);
+
+}
+.az-footer-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+.az-footer-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:rgba(255,255,255,.15);
+
+    margin:var(--az-space-5) 0;
+
+}
+.az-footer-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:var(--az-space-3);
+
+    flex-wrap:wrap;
+
+}
+.az-footer-copy{
+
+    color:rgba(255,255,255,.55);
+
+    font-size:14px;
+
+}
+.az-footer-social{
+
+    display:flex;
+
+    gap:12px;
+
+}
+.az-footer-social-item{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    transition:var(--az-transition);
+
+}
+.az-footer-social-item:hover{
+
+    background:var(--az-accent);
+
+    transform:translateY(-4px);
+
+}
+.az-footer-logo{
+
+    width:64px;
+
+    height:auto;
+
+}
+.az-footer-glass{
+
+    background:rgba(43,45,66,.82);
+
+    backdrop-filter:blur(20px);
+
+}
+.az-footer-light{
+
+    background:var(--az-surface);
+
+    color:var(--az-text);
+
+}
+
+.az-footer-light
+
+.az-footer-title{
+
+    color:var(--az-primary);
+
+}
+
+.az-footer-light
+
+.az-footer-link{
+
+    color:var(--az-text-muted);
+
+}
+.az-footer-fixed{
+
+    position:fixed;
+
+    bottom:0;
+
+    left:0;
+
+}
+@media(max-width:768px){
+
+    .az-footer-bottom{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}

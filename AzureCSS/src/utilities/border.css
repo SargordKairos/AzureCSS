@@ -1,0 +1,161 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Border Utilities
+==========================================*/
+.az-border{
+
+    border:1px solid var(--az-border);
+
+}
+
+.az-border-0{
+
+    border:none;
+
+}
+
+.az-border-2{
+
+    border-width:2px;
+
+}
+
+.az-border-3{
+
+    border-width:3px;
+
+}
+.az-border-top{
+
+    border-top:1px solid var(--az-border);
+
+}
+
+.az-border-bottom{
+
+    border-bottom:1px solid var(--az-border);
+
+}
+
+.az-border-left{
+
+    border-left:1px solid var(--az-border);
+
+}
+
+.az-border-right{
+
+    border-right:1px solid var(--az-border);
+
+}
+.az-border-solid{
+
+    border-style:solid;
+
+}
+
+.az-border-dashed{
+
+    border-style:dashed;
+
+}
+
+.az-border-dotted{
+
+    border-style:dotted;
+
+}
+
+.az-border-double{
+
+    border-style:double;
+
+}
+.az-radius-none{
+
+    border-radius:0;
+
+}
+
+.az-radius-sm{
+
+    border-radius:var(--az-radius-sm);
+
+}
+
+.az-radius-md{
+
+    border-radius:var(--az-radius-md);
+
+}
+
+.az-radius-lg{
+
+    border-radius:var(--az-radius-lg);
+
+}
+
+.az-radius-xl{
+
+    border-radius:var(--az-radius-xl);
+
+}
+
+.az-radius-full{
+
+    border-radius:999px;
+
+}
+.az-border-primary{
+
+    border-color:var(--az-primary);
+
+}
+
+.az-border-accent{
+
+    border-color:var(--az-accent);
+
+}
+
+.az-border-success{
+
+    border-color:var(--az-success);
+
+}
+
+.az-border-danger{
+
+    border-color:var(--az-danger);
+
+}
+
+.az-border-warning{
+
+    border-color:var(--az-warning);
+
+}
+
+.az-border-info{
+
+    border-color:var(--az-info);
+
+}
+
+.az-border-light{
+
+    border-color:var(--az-light);
+
+}
+
+.az-border-dark{
+
+    border-color:var(--az-dark);
+
+}
+.az-border-transparent{
+
+    border-color:transparent;
+
+}

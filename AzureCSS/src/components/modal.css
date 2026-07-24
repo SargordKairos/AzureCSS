@@ -1,0 +1,229 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Modal
+==========================================*/
+.az-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:var(--az-space-5);
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(8px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:var(--az-transition);
+
+    z-index:var(--az-z-modal);
+
+}
+.az-modal.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+.az-modal-window{
+
+    width:100%;
+
+    max-width:650px;
+
+    background:var(--az-surface);
+
+    border-radius:var(--az-radius-lg);
+
+    box-shadow:var(--az-shadow-lg);
+
+    overflow:hidden;
+
+    transform:translateY(-30px) scale(.95);
+
+    transition:var(--az-transition);
+
+}
+.az-modal.active
+
+.az-modal-window{
+
+    transform:translateY(0) scale(1);
+
+}
+.az-modal-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:var(--az-space-4);
+
+    border-bottom:1px solid var(--az-border);
+
+}
+.az-modal-title{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--az-primary);
+
+}
+.az-modal-close{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    transition:var(--az-transition);
+
+}
+.az-modal-close:hover{
+
+    background:rgba(0,0,0,.08);
+
+}
+.az-modal-body{
+
+    padding:var(--az-space-5);
+
+    color:var(--az-text);
+
+    line-height:1.9;
+
+}
+.az-modal-footer{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:var(--az-space-3);
+
+    padding:var(--az-space-4);
+
+    border-top:1px solid var(--az-border);
+
+}
+.az-modal-sm
+
+.az-modal-window{
+
+    max-width:400px;
+
+}
+.az-modal-md
+
+.az-modal-window{
+
+    max-width:650px;
+
+}
+.az-modal-lg
+
+.az-modal-window{
+
+    max-width:900px;
+
+}
+.az-modal-full
+
+.az-modal-window{
+
+    width:100%;
+
+    height:100%;
+
+    max-width:none;
+
+    border-radius:0;
+
+}
+.az-modal-glass
+
+.az-modal-window{
+
+    background:rgba(255,255,255,.28);
+
+    backdrop-filter:blur(22px);
+
+}
+.az-modal-borderless
+
+.az-modal-window{
+
+    border:none;
+
+}
+.az-modal-round
+
+.az-modal-window{
+
+    border-radius:40px;
+
+}
+.az-modal-scroll
+
+.az-modal-body{
+
+    max-height:70vh;
+
+    overflow:auto;
+
+}
+.az-modal-loading{
+
+    pointer-events:none;
+
+}
+.az-modal-fade
+
+.az-modal-window{
+
+    transition:
+
+        opacity .3s,
+
+        transform .3s;
+
+}
+.az-modal-zoom
+
+.az-modal-window{
+
+    transform:scale(.8);
+
+}
+.az-modal-zoom.active
+
+.az-modal-window{
+
+    transform:scale(1);
+
+}

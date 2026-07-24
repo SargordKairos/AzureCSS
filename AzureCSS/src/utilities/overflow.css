@@ -1,0 +1,111 @@
+/*=========================================
+            Azure CSS v1.0
+
+         Overflow Utilities
+==========================================*/
+.az-overflow-auto{
+
+    overflow:auto;
+
+}
+
+.az-overflow-hidden{
+
+    overflow:hidden;
+
+}
+
+.az-overflow-visible{
+
+    overflow:visible;
+
+}
+
+.az-overflow-scroll{
+
+    overflow:scroll;
+
+}
+.az-overflow-x-auto{
+
+    overflow-x:auto;
+
+}
+
+.az-overflow-x-hidden{
+
+    overflow-x:hidden;
+
+}
+
+.az-overflow-x-scroll{
+
+    overflow-x:scroll;
+
+}
+
+.az-overflow-x-visible{
+
+    overflow-x:visible;
+
+}
+.az-overflow-y-auto{
+
+    overflow-y:auto;
+
+}
+
+.az-overflow-y-hidden{
+
+    overflow-y:hidden;
+
+}
+
+.az-overflow-y-scroll{
+
+    overflow-y:scroll;
+
+}
+
+.az-overflow-y-visible{
+
+    overflow-y:visible;
+
+}
+.az-text-ellipsis{
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+    white-space:nowrap;
+
+}
+.az-break-word{
+
+    word-break:break-word;
+
+}
+
+.az-break-all{
+
+    word-break:break-all;
+
+}
+
+.az-break-normal{
+
+    word-break:normal;
+
+}
+.az-scroll-smooth{
+
+    scroll-behavior:smooth;
+
+}
+
+.az-scroll-auto{
+
+    scroll-behavior:auto;
+
+}

@@ -1,0 +1,167 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Reset
+==========================================*/
+
+/*============================
+    Universal
+=============================*/
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/*============================
+        HTML
+=============================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+    -webkit-text-size-adjust:100%;
+
+}
+
+/*============================
+        Body
+=============================*/
+
+body{
+
+    min-height:100vh;
+
+    text-rendering:optimizeLegibility;
+
+    -webkit-font-smoothing:antialiased;
+
+}
+
+/*============================
+        Lists
+=============================*/
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/*============================
+        Links
+=============================*/
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+/*============================
+        Images
+=============================*/
+
+img,
+picture,
+video,
+canvas,
+svg{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+/*============================
+        Forms
+=============================*/
+
+input,
+textarea,
+select,
+button{
+
+    font:inherit;
+
+    color:inherit;
+
+}
+
+/*============================
+        Buttons
+=============================*/
+
+button{
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+/*============================
+        Table
+=============================*/
+
+table{
+
+    border-collapse:collapse;
+
+    border-spacing:0;
+
+}
+
+/*============================
+        Fieldset
+=============================*/
+
+fieldset{
+
+    border:none;
+
+}
+
+/*============================
+        Textarea
+=============================*/
+
+textarea{
+
+    resize:vertical;
+
+}
+
+/*============================
+        Input
+=============================*/
+
+input{
+
+    outline:none;
+
+}
+
+/*============================
+        Hidden
+=============================*/
+
+[hidden]{
+
+    display:none !important;
+
+}

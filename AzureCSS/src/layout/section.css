@@ -1,0 +1,111 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Section Layout
+==========================================*/
+.az-section{
+
+    width:100%;
+
+    position:relative;
+
+}
+.az-section-xs{
+
+    padding:24px 0;
+
+}
+
+.az-section-sm{
+
+    padding:40px 0;
+
+}
+
+.az-section-md{
+
+    padding:64px 0;
+
+}
+
+.az-section-lg{
+
+    padding:96px 0;
+
+}
+
+.az-section-xl{
+
+    padding:128px 0;
+
+}
+.az-section-screen{
+
+    min-height:100vh;
+
+}
+.az-section-center{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+.az-section-primary{
+
+    background:var(--az-primary);
+
+}
+
+.az-section-light{
+
+    background:var(--az-light);
+
+}
+
+.az-section-dark{
+
+    background:var(--az-dark);
+
+}
+
+.az-section-accent{
+
+    background:var(--az-accent);
+
+}
+.az-hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+.az-section-overlay{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+.az-section-overlay::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+    pointer-events:none;
+
+}

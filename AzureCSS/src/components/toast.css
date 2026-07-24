@@ -1,0 +1,202 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Toast
+==========================================*/
+.az-toast-container{
+
+    position:fixed;
+
+    top:24px;
+
+    left:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    z-index:var(--az-z-toast);
+
+}
+.az-toast{
+
+    min-width:320px;
+
+    max-width:420px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding:16px 18px;
+
+    border-radius:var(--az-radius-lg);
+
+    background:var(--az-surface);
+
+    border:1px solid var(--az-border);
+
+    box-shadow:var(--az-shadow-lg);
+
+    transition:var(--az-transition);
+
+}
+.az-toast:hover{
+
+    transform:translateY(-2px);
+
+}
+.az-toast-icon{
+
+    width:24px;
+
+    height:24px;
+
+    flex-shrink:0;
+
+}
+.az-toast-content{
+
+    flex:1;
+
+}
+.az-toast-title{
+
+    font-size:17px;
+
+    font-weight:700;
+
+    color:var(--az-primary);
+
+}
+.az-toast-message{
+
+    margin-top:4px;
+
+    color:var(--az-text-muted);
+
+    line-height:1.6;
+
+}
+.az-toast-close{
+
+    cursor:pointer;
+
+    width:34px;
+
+    height:34px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    transition:var(--az-transition);
+
+}
+.az-toast-close:hover{
+
+    background:rgba(0,0,0,.08);
+
+}
+.az-toast-success{
+
+    border-right:5px solid var(--az-success);
+
+}
+.az-toast-error{
+
+    border-right:5px solid var(--az-danger);
+
+}
+.az-toast-warning{
+
+    border-right:5px solid var(--az-warning);
+
+}
+.az-toast-info{
+
+    border-right:5px solid var(--az-info);
+
+}
+.az-toast-glass{
+
+    background:rgba(255,255,255,.30);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-toast-round{
+
+    border-radius:999px;
+
+}
+.az-toast-shadow{
+
+    box-shadow:var(--az-shadow-xl);
+
+}
+.az-toast-slide{
+
+    animation:azToastSlide .35s ease;
+
+}
+@keyframes azToastSlide{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+.az-toast-hide{
+
+    animation:azToastHide .3s forwards;
+
+}
+@keyframes azToastHide{
+
+    to{
+
+        opacity:0;
+
+        transform:translateX(-40px);
+
+    }
+
+}
+@media(max-width:768px){
+
+    .az-toast{
+
+        min-width:100%;
+
+    }
+
+    .az-toast-container{
+
+        left:12px;
+
+        right:12px;
+
+    }
+
+}

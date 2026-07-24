@@ -1,0 +1,237 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Display Utilities
+==========================================*/
+.az-block{
+
+    display:block;
+
+}
+
+.az-inline{
+
+    display:inline;
+
+}
+
+.az-inline-block{
+
+    display:inline-block;
+
+}
+
+.az-flex{
+
+    display:flex;
+
+}
+
+.az-inline-flex{
+
+    display:inline-flex;
+
+}
+
+.az-grid{
+
+    display:grid;
+
+}
+
+.az-inline-grid{
+
+    display:inline-grid;
+
+}
+
+.az-none{
+
+    display:none;
+
+}
+.az-flex-row{
+
+    flex-direction:row;
+
+}
+
+.az-flex-column{
+
+    flex-direction:column;
+
+}
+
+.az-flex-row-reverse{
+
+    flex-direction:row-reverse;
+
+}
+
+.az-flex-column-reverse{
+
+    flex-direction:column-reverse;
+
+}
+.az-flex-wrap{
+
+    flex-wrap:wrap;
+
+}
+
+.az-flex-nowrap{
+
+    flex-wrap:nowrap;
+
+}
+
+.az-flex-wrap-reverse{
+
+    flex-wrap:wrap-reverse;
+
+}
+.az-justify-start{
+
+    justify-content:flex-start;
+
+}
+
+.az-justify-center{
+
+    justify-content:center;
+
+}
+
+.az-justify-end{
+
+    justify-content:flex-end;
+
+}
+
+.az-justify-between{
+
+    justify-content:space-between;
+
+}
+
+.az-justify-around{
+
+    justify-content:space-around;
+
+}
+
+.az-justify-evenly{
+
+    justify-content:space-evenly;
+
+}
+.az-items-start{
+
+    align-items:flex-start;
+
+}
+
+.az-items-center{
+
+    align-items:center;
+
+}
+
+.az-items-end{
+
+    align-items:flex-end;
+
+}
+
+.az-items-stretch{
+
+    align-items:stretch;
+
+}
+
+.az-items-baseline{
+
+    align-items:baseline;
+
+}
+.az-content-start{
+
+    align-content:flex-start;
+
+}
+
+.az-content-center{
+
+    align-content:center;
+
+}
+
+.az-content-end{
+
+    align-content:flex-end;
+
+}
+
+.az-content-between{
+
+    align-content:space-between;
+
+}
+
+.az-content-around{
+
+    align-content:space-around;
+
+}
+
+.az-content-evenly{
+
+    align-content:space-evenly;
+
+}
+.az-self-start{
+
+    align-self:flex-start;
+
+}
+
+.az-self-center{
+
+    align-self:center;
+
+}
+
+.az-self-end{
+
+    align-self:flex-end;
+
+}
+
+.az-self-stretch{
+
+    align-self:stretch;
+
+}
+.az-grow{
+
+    flex-grow:1;
+
+}
+
+.az-grow-0{
+
+    flex-grow:0;
+
+}
+
+.az-shrink{
+
+    flex-shrink:1;
+
+}
+
+.az-shrink-0{
+
+    flex-shrink:0;
+
+}

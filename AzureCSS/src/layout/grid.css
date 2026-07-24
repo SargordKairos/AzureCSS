@@ -1,0 +1,151 @@
+/*=========================================
+            Azure CSS v1.0
+
+             Grid Layout
+==========================================*/
+.az-grid{
+
+    display:grid;
+
+}
+.az-grid-1{
+
+    grid-template-columns:repeat(1,1fr);
+
+}
+
+.az-grid-2{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.az-grid-3{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.az-grid-4{
+
+    grid-template-columns:repeat(4,1fr);
+
+}
+
+.az-grid-5{
+
+    grid-template-columns:repeat(5,1fr);
+
+}
+
+.az-grid-6{
+
+    grid-template-columns:repeat(6,1fr);
+
+}
+
+.az-grid-12{
+
+    grid-template-columns:repeat(12,1fr);
+
+}
+.az-grid-auto-sm{
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+}
+
+.az-grid-auto-md{
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+
+}
+
+.az-grid-auto-lg{
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(340px,1fr));
+
+}
+.az-grid-gap-sm{
+
+    gap:12px;
+
+}
+
+.az-grid-gap-md{
+
+    gap:20px;
+
+}
+
+.az-grid-gap-lg{
+
+    gap:32px;
+
+}
+.az-grid-center{
+
+    justify-items:center;
+
+    align-items:center;
+
+}
+
+.az-grid-start{
+
+    justify-items:start;
+
+    align-items:start;
+
+}
+
+.az-grid-end{
+
+    justify-items:end;
+
+    align-items:end;
+
+}
+.az-col-span-2{
+
+    grid-column:span 2;
+
+}
+
+.az-col-span-3{
+
+    grid-column:span 3;
+
+}
+
+.az-col-span-4{
+
+    grid-column:span 4;
+
+}
+
+.az-col-span-6{
+
+    grid-column:span 6;
+
+}
+
+.az-col-span-full{
+
+    grid-column:1 / -1;
+
+}
+.az-row-span-2{
+
+    grid-row:span 2;
+
+}
+
+.az-row-span-3{
+
+    grid-row:span 3;
+
+}

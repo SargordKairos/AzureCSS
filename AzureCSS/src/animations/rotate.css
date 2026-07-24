@@ -1,0 +1,100 @@
+/*=========================================
+            Azure CSS v1.0
+
+           Rotate Animation
+==========================================*/
+@keyframes az-rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes az-rotate-reverse{
+
+    from{
+
+        transform:rotate(360deg);
+
+    }
+
+    to{
+
+        transform:rotate(0deg);
+
+    }
+
+}
+.az-rotate{
+
+    animation:
+        az-rotate
+        1s
+        linear;
+
+}
+
+.az-rotate-reverse{
+
+    animation:
+        az-rotate-reverse
+        1s
+        linear;
+
+}.az-rotate-infinite{
+
+    animation:
+        az-rotate
+        2s
+        linear
+        infinite;
+
+}
+
+.az-rotate-reverse-infinite{
+
+    animation:
+        az-rotate-reverse
+        2s
+        linear
+        infinite;
+
+}
+.az-rotate-fast{
+
+    animation:
+        az-rotate
+        .5s
+        linear;
+
+}
+
+.az-rotate-slow{
+
+    animation:
+        az-rotate
+        3s
+        linear;
+
+}
+.az-hover-rotate{
+
+    transition:
+        transform .6s;
+
+}
+
+.az-hover-rotate:hover{
+
+    transform:rotate(180deg);
+
+}

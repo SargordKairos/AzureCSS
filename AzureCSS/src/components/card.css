@@ -1,0 +1,255 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Card
+==========================================*/
+.az-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:var(--az-surface);
+
+    border:1px solid var(--az-border);
+
+    border-radius:var(--az-radius-lg);
+
+    box-shadow:var(--az-shadow-sm);
+
+    overflow:hidden;
+
+    transition:var(--az-transition);
+
+}
+.az-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--az-shadow-lg);
+
+}
+.az-card-header{
+
+    padding:var(--az-space-4);
+
+    border-bottom:1px solid var(--az-border);
+
+}
+.az-card-body{
+
+    padding:var(--az-space-4);
+
+    flex:1;
+
+}
+.az-card-footer{
+
+    padding:var(--az-space-4);
+
+    border-top:1px solid var(--az-border);
+
+}
+.az-card-image{
+
+    width:100%;
+
+    height:auto;
+
+    object-fit:cover;
+
+}
+.az-card-title{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--az-primary);
+
+    margin-bottom:var(--az-space-2);
+
+}
+.az-card-subtitle{
+
+    font-size:15px;
+
+    color:var(--az-text-muted);
+
+    margin-bottom:var(--az-space-3);
+
+}
+.az-card-text{
+
+    color:var(--az-text);
+
+    line-height:1.9;
+
+}
+.az-card-compact
+
+.az-card-header,
+
+.az-card-compact
+
+.az-card-body,
+
+.az-card-compact
+
+.az-card-footer{
+
+    padding:var(--az-space-2);
+
+}
+.az-card-large
+
+.az-card-header,
+
+.az-card-large
+
+.az-card-body,
+
+.az-card-large
+
+.az-card-footer{
+
+    padding:var(--az-space-6);
+
+}
+.az-card-flat{
+
+    box-shadow:none;
+
+}
+.az-card-outline{
+
+    background:transparent;
+
+    box-shadow:none;
+
+}
+.az-card-glass{
+
+    background:
+
+        rgba(255,255,255,.35);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+}
+.az-card-gradient{
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            var(--az-primary),
+
+            var(--az-accent)
+
+        );
+
+    color:var(--az-white);
+
+}
+.az-card-shadow-sm{
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+
+.az-card-shadow-md{
+
+    box-shadow:var(--az-shadow-md);
+
+}
+
+.az-card-shadow-lg{
+
+    box-shadow:var(--az-shadow-lg);
+
+}
+.az-card-round{
+
+    border-radius:999px;
+
+}
+.az-card-borderless{
+
+    border:none;
+
+}
+.az-card-clickable{
+
+    cursor:pointer;
+
+}
+.az-card-disabled{
+
+    opacity:.5;
+
+    pointer-events:none;
+
+}
+.az-card-loading{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+.az-card-loading::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            transparent,
+
+            rgba(255,255,255,.25),
+
+            transparent
+
+        );
+
+    animation:
+
+        az-card-loading
+
+        1.5s infinite;
+
+}
+@keyframes az-card-loading{
+
+    from{
+
+        transform:translateX(-100%);
+
+    }
+
+    to{
+
+        transform:translateX(100%);
+
+    }
+
+}
+.az-card-cover{
+
+    aspect-ratio:16/9;
+
+    object-fit:cover;
+
+}

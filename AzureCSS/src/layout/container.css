@@ -1,0 +1,75 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Container Layout
+==========================================*/
+.az-container{
+
+    width:100%;
+    margin-left:auto;
+    margin-right:auto;
+    padding-left:16px;
+    padding-right:16px;
+
+}
+.az-container-sm{
+
+    max-width:640px;
+
+}
+
+.az-container-md{
+
+    max-width:768px;
+
+}
+
+.az-container-lg{
+
+    max-width:1024px;
+
+}
+
+.az-container-xl{
+
+    max-width:1280px;
+
+}
+
+.az-container-2xl{
+
+    max-width:1536px;
+
+}
+.az-container-fluid{
+
+    width:100%;
+    max-width:none;
+
+}
+.az-container-reading{
+
+    max-width:760px;
+
+}
+.az-container-narrow{
+
+    max-width:540px;
+
+}
+.az-container-wide{
+
+    max-width:1700px;
+
+}
+.az-container-no-padding{
+
+    padding-left:0;
+    padding-right:0;
+
+}
+.az-container-center{
+
+    margin-inline:auto;
+
+}

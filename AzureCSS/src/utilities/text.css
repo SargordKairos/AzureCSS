@@ -1,0 +1,292 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Text Utilities
+==========================================*/
+.az-text-left{
+
+    text-align:left;
+
+}
+
+.az-text-center{
+
+    text-align:center;
+
+}
+
+.az-text-right{
+
+    text-align:right;
+
+}
+
+.az-text-justify{
+
+    text-align:justify;
+
+}
+.az-fw-light{
+
+    font-weight:300;
+
+}
+
+.az-fw-normal{
+
+    font-weight:400;
+
+}
+
+.az-fw-medium{
+
+    font-weight:500;
+
+}
+
+.az-fw-semibold{
+
+    font-weight:600;
+
+}
+
+.az-fw-bold{
+
+    font-weight:700;
+
+}
+
+.az-fw-black{
+
+    font-weight:900;
+
+}
+.az-text-xs{
+
+    font-size:.75rem;
+
+}
+
+.az-text-sm{
+
+    font-size:.875rem;
+
+}
+
+.az-text-md{
+
+    font-size:1rem;
+
+}
+
+.az-text-lg{
+
+    font-size:1.125rem;
+
+}
+
+.az-text-xl{
+
+    font-size:1.25rem;
+
+}
+
+.az-text-2xl{
+
+    font-size:1.5rem;
+
+}
+
+.az-text-3xl{
+
+    font-size:2rem;
+
+}
+
+.az-text-4xl{
+
+    font-size:2.5rem;
+
+}
+.az-leading-tight{
+
+    line-height:1.2;
+
+}
+
+.az-leading-normal{
+
+    line-height:1.5;
+
+}
+
+.az-leading-loose{
+
+    line-height:2;
+
+}
+.az-uppercase{
+
+    text-transform:uppercase;
+
+}
+
+.az-lowercase{
+
+    text-transform:lowercase;
+
+}
+
+.az-capitalize{
+
+    text-transform:capitalize;
+
+}
+
+.az-normal-case{
+
+    text-transform:none;
+
+}
+.az-underline{
+
+    text-decoration:underline;
+
+}
+
+.az-overline{
+
+    text-decoration:overline;
+
+}
+
+.az-line-through{
+
+    text-decoration:line-through;
+
+}
+
+.az-no-decoration{
+
+    text-decoration:none;
+
+}
+.az-nowrap{
+
+    white-space:nowrap;
+
+}
+
+.az-pre{
+
+    white-space:pre;
+
+}
+
+.az-pre-wrap{
+
+    white-space:pre-wrap;
+
+}
+
+.az-break-spaces{
+
+    white-space:break-spaces;
+
+}
+.az-tracking-tight{
+
+    letter-spacing:-.5px;
+
+}
+
+.az-tracking-normal{
+
+    letter-spacing:0;
+
+}
+
+.az-tracking-wide{
+
+    letter-spacing:1px;
+
+}
+.az-text-primary{
+
+    color:var(--az-primary);
+
+}
+
+.az-text-accent{
+
+    color:var(--az-accent);
+
+}
+
+.az-text-success{
+
+    color:var(--az-success);
+
+}
+
+.az-text-danger{
+
+    color:var(--az-danger);
+
+}
+
+.az-text-warning{
+
+    color:var(--az-warning);
+
+}
+
+.az-text-info{
+
+    color:var(--az-info);
+
+}
+
+.az-text-light{
+
+    color:var(--az-light);
+
+}
+
+.az-text-dark{
+
+    color:var(--az-dark);
+
+}
+
+.az-text-muted{
+
+    color:var(--az-muted);
+
+}
+.az-text-ellipsis{
+
+    overflow:hidden;
+
+    white-space:nowrap;
+
+    text-overflow:ellipsis;
+
+}
+.az-no-select{
+
+    user-select:none;
+
+}
+
+.az-select-all{
+
+    user-select:all;
+
+}
+
+.az-select-text{
+
+    user-select:text;
+
+}

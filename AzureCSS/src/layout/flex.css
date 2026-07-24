@@ -1,0 +1,135 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Flex Layout
+==========================================*/
+.az-row{
+
+    display:flex;
+
+    flex-direction:row;
+
+}
+
+.az-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+.az-row-wrap{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+}
+
+.az-row-nowrap{
+
+    display:flex;
+
+    flex-wrap:nowrap;
+
+}
+.az-start{
+
+    justify-content:flex-start;
+
+}
+
+.az-center{
+
+    justify-content:center;
+
+}
+
+.az-end{
+
+    justify-content:flex-end;
+
+}
+
+.az-between{
+
+    justify-content:space-between;
+
+}
+
+.az-around{
+
+    justify-content:space-around;
+
+}
+
+.az-evenly{
+
+    justify-content:space-evenly;
+
+}
+.az-items-start{
+
+    align-items:flex-start;
+
+}
+
+.az-items-center{
+
+    align-items:center;
+
+}
+
+.az-items-end{
+
+    align-items:flex-end;
+
+}
+
+.az-items-stretch{
+
+    align-items:stretch;
+
+}
+
+.az-items-baseline{
+
+    align-items:baseline;
+
+}
+.az-flex-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+.az-grow{
+
+    flex-grow:1;
+
+}
+
+.az-no-grow{
+
+    flex-grow:0;
+
+}
+.az-shrink{
+
+    flex-shrink:1;
+
+}
+
+.az-no-shrink{
+
+    flex-shrink:0;
+
+}
+.az-flex-fill{
+
+    flex:1 1 auto;
+
+}

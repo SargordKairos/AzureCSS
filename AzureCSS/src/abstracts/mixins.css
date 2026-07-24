@@ -1,0 +1,27 @@
+/*=========================================
+            Azure CSS v1.0
+
+               Mixins
+==========================================*/
+
+/*
+    Azure CSS Core uses pure CSS.
+
+    This file is reserved for:
+
+    • Future SCSS Mixins
+    • Shared reusable patterns
+    • Internal snippets
+    • Plugin extensions
+
+    Example (SCSS future):
+
+    @mixin flex-center{
+
+        display:flex;
+        justify-content:center;
+        align-items:center;
+
+    }
+
+*/

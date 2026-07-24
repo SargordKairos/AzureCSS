@@ -1,0 +1,106 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Fade Animation
+==========================================*/
+@keyframes az-fade-in{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes az-fade-out{
+
+    from{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        opacity:0;
+
+    }
+
+}
+.az-fade-in{
+
+    animation:
+        az-fade-in
+        .5s
+        ease;
+
+}
+.az-fade-out{
+
+    animation:
+        az-fade-out
+        .5s
+        ease;
+
+}
+.az-fade-out{
+
+    animation:
+        az-fade-out
+        .5s
+        ease;
+
+}
+.az-fade-in-fast{
+
+    animation:
+        az-fade-in
+        .25s
+        ease;
+
+}
+
+.az-fade-out-fast{
+
+    animation:
+        az-fade-out
+        .25s
+        ease;
+
+}
+.az-fade-in-slow{
+
+    animation:
+        az-fade-in
+        1.2s
+        ease;
+
+}
+
+.az-fade-out-slow{
+
+    animation:
+        az-fade-out
+        1.2s
+        ease;
+
+}
+.az-hover-fade{
+
+    transition:
+        opacity var(--az-transition);
+
+}
+
+.az-hover-fade:hover{
+
+    opacity:.7;
+
+}

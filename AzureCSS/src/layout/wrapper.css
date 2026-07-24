@@ -1,0 +1,91 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Wrapper Layout
+==========================================*/
+.az-wrapper{
+
+    width:100%;
+
+    position:relative;
+
+}
+.az-wrapper-center{
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+.az-wrapper-full{
+
+    width:100vw;
+
+}
+.az-wrapper-screen{
+
+    width:100vw;
+
+    min-height:100vh;
+
+}
+.az-wrapper-scroll{
+
+    overflow:auto;
+
+}
+
+.az-wrapper-scroll-x{
+
+    overflow-x:auto;
+
+}
+
+.az-wrapper-scroll-y{
+
+    overflow-y:auto;
+
+}
+.az-wrapper-hidden{
+
+    overflow:hidden;
+
+}
+.az-wrapper-relative{
+
+    position:relative;
+
+}
+
+.az-wrapper-fixed{
+
+    position:fixed;
+
+}
+
+.az-wrapper-absolute{
+
+    position:absolute;
+
+}
+.az-wrapper-layer{
+
+    isolation:isolate;
+
+}
+.az-wrapper-rounded{
+
+    border-radius:var(--az-radius-lg);
+
+    overflow:hidden;
+
+}
+.az-wrapper-glass{
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+}

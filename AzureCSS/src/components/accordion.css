@@ -1,0 +1,157 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Accordion
+==========================================*/
+.az-accordion{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--az-space-2);
+
+}
+.az-accordion-item{
+
+    background:var(--az-surface);
+
+    border:1px solid var(--az-border);
+
+    border-radius:var(--az-radius-md);
+
+    overflow:hidden;
+
+    transition:var(--az-transition);
+
+}
+.az-accordion-item:hover{
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-accordion-header{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 22px;
+
+    cursor:pointer;
+
+}
+.az-accordion-title{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:var(--az-primary);
+
+}
+.az-accordion-icon{
+
+    width:20px;
+
+    height:20px;
+
+    transition:300ms;
+
+}
+.az-accordion-item.active
+
+.az-accordion-icon{
+
+    transform:rotate(180deg);
+
+}
+.az-accordion-body{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:
+
+        max-height .35s ease,
+
+        padding .35s ease;
+
+    padding:0 22px;
+
+}
+.az-accordion-item.active
+
+.az-accordion-body{
+
+    max-height:500px;
+
+    padding:
+
+        0 22px 20px;
+
+}
+.az-accordion-text{
+
+    color:var(--az-text-muted);
+
+    line-height:1.9;
+
+}
+.az-accordion-header{
+
+    border-bottom:1px solid transparent;
+
+}
+.az-accordion-header{
+
+    border-bottom:1px solid transparent;
+
+}
+.az-accordion-glass{
+
+    background:
+
+    rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-accordion-borderless{
+
+    border:none;
+
+}
+.az-accordion-compact
+
+.az-accordion-header{
+
+    padding:12px 18px;
+
+}
+.az-accordion-large
+
+.az-accordion-header{
+
+    padding:24px 30px;
+
+}
+.az-accordion-round{
+
+    border-radius:999px;
+
+}
+.az-accordion-disabled{
+
+    opacity:.55;
+
+    pointer-events:none;
+
+}

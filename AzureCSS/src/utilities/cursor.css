@@ -1,0 +1,149 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Cursor Utilities
+==========================================*/
+.az-cursor-auto{
+
+    cursor:auto;
+
+}
+
+.az-cursor-default{
+
+    cursor:default;
+
+}
+
+.az-cursor-pointer{
+
+    cursor:pointer;
+
+}
+
+.az-cursor-text{
+
+    cursor:text;
+
+}
+
+.az-cursor-move{
+
+    cursor:move;
+
+}
+
+.az-cursor-help{
+
+    cursor:help;
+
+}
+
+.az-cursor-wait{
+
+    cursor:wait;
+
+}
+
+.az-cursor-progress{
+
+    cursor:progress;
+
+}
+.az-cursor-ns{
+
+    cursor:ns-resize;
+
+}
+
+.az-cursor-ew{
+
+    cursor:ew-resize;
+
+}
+
+.az-cursor-nesw{
+
+    cursor:nesw-resize;
+
+}
+
+.az-cursor-nwse{
+
+    cursor:nwse-resize;
+
+}
+
+.az-cursor-col{
+
+    cursor:col-resize;
+
+}
+
+.az-cursor-row{
+
+    cursor:row-resize;
+
+}
+.az-cursor-grab{
+
+    cursor:grab;
+
+}
+
+.az-cursor-grabbing{
+
+    cursor:grabbing;
+
+}
+
+.az-cursor-copy{
+
+    cursor:copy;
+
+}
+
+.az-cursor-alias{
+
+    cursor:alias;
+
+}
+
+.az-cursor-cell{
+
+    cursor:cell;
+
+}
+.az-cursor-not-allowed{
+
+    cursor:not-allowed;
+
+}
+
+.az-cursor-no-drop{
+
+    cursor:no-drop;
+
+}
+.az-cursor-zoom-in{
+
+    cursor:zoom-in;
+
+}
+
+.az-cursor-zoom-out{
+
+    cursor:zoom-out;
+
+}
+.az-cursor-crosshair{
+
+    cursor:crosshair;
+
+}
+
+.az-cursor-none{
+
+    cursor:none;
+
+}

@@ -1,0 +1,112 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Columns Layout
+==========================================*/
+.az-cols-auto{
+
+    columns:auto;
+
+}
+.az-cols-1{
+
+    columns:1;
+
+}
+
+.az-cols-2{
+
+    columns:2;
+
+}
+
+.az-cols-3{
+
+    columns:3;
+
+}
+
+.az-cols-4{
+
+    columns:4;
+
+}
+
+.az-cols-5{
+
+    columns:5;
+
+}
+
+.az-cols-6{
+
+    columns:6;
+
+}
+.az-cols-gap-sm{
+
+    column-gap:12px;
+
+}
+
+.az-cols-gap-md{
+
+    column-gap:20px;
+
+}
+
+.az-cols-gap-lg{
+
+    column-gap:32px;
+
+}
+.az-cols-rule{
+
+    column-rule:1px solid var(--az-border);
+
+}
+
+.az-cols-rule-2{
+
+    column-rule:2px solid var(--az-border);
+
+}
+.az-cols-width-xs{
+
+    column-width:120px;
+
+}
+
+.az-cols-width-sm{
+
+    column-width:180px;
+
+}
+
+.az-cols-width-md{
+
+    column-width:240px;
+
+}
+
+.az-cols-width-lg{
+
+    column-width:320px;
+
+}
+.az-col-break{
+
+    break-inside:avoid;
+
+}
+.az-cols-fill-auto{
+
+    column-fill:auto;
+
+}
+
+.az-cols-fill-balance{
+
+    column-fill:balance;
+
+}

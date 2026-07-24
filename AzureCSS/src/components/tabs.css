@@ -1,0 +1,197 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Tabs
+==========================================*/
+.az-tabs{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--az-space-4);
+
+}
+.az-tabs-nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    border-bottom:1px solid var(--az-border);
+
+    overflow-x:auto;
+
+}
+.az-tab:hover{
+
+    background:rgba(0,0,0,.04);
+
+}
+.az-tab-active{
+
+    color:var(--az-primary);
+
+    border-bottom:3px solid var(--az-accent);
+
+    font-weight:700;
+
+}
+.az-tab-disabled{
+
+    opacity:.45;
+
+    pointer-events:none;
+
+}
+.az-tabs-content{
+
+    width:100%;
+
+}
+.az-tab-pane{
+
+    display:none;
+
+}
+.az-tab-pane-active{
+
+    display:block;
+
+}
+.az-tabs-vertical{
+
+    flex-direction:row;
+
+}
+.az-tabs-vertical
+
+.az-tabs-nav{
+
+    width:260px;
+
+    flex-direction:column;
+
+    border-bottom:none;
+
+    border-left:1px solid var(--az-border);
+
+}
+.az-tabs-vertical
+
+.az-tab{
+
+    width:100%;
+
+    border-radius:0;
+
+}
+.az-tabs-pills
+
+.az-tab{
+
+    border-radius:999px;
+
+}
+.az-tabs-pills
+
+.az-tab-active{
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+    border:none;
+
+}
+.az-tabs-underline
+
+.az-tab{
+
+    border-bottom:2px solid transparent;
+
+}
+.az-tabs-underline
+
+.az-tab-active{
+
+    border-bottom-color:var(--az-accent);
+
+}
+.az-tabs-glass
+
+.az-tab{
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-tabs-fluid
+
+.az-tabs-nav{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(auto-fit,minmax(120px,1fr));
+
+}
+.az-tabs-shadow{
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-tab-pane-fade{
+
+    animation:azTabFade .25s ease;
+
+}
+@keyframes azTabFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(12px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+@media(max-width:768px){
+
+    .az-tabs-vertical{
+
+        flex-direction:column;
+
+    }
+
+    .az-tabs-vertical
+
+    .az-tabs-nav{
+
+        width:100%;
+
+        flex-direction:row;
+
+        border-left:none;
+
+        border-bottom:1px solid var(--az-border);
+
+    }
+
+}
+

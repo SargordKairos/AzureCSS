@@ -1,0 +1,283 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Button
+==========================================*/
+.az-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    min-height:48px;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:var(--az-radius-md);
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    user-select:none;
+
+    transition:var(--az-transition);
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--az-shadow-md);
+
+}
+.az-btn:active{
+
+    transform:translateY(0);
+
+    scale:.97;
+
+}
+.az-btn:disabled,
+.az-btn-disabled{
+
+    opacity:.5;
+
+    pointer-events:none;
+
+}
+.az-btn-sm{
+
+    min-height:36px;
+
+    padding:8px 16px;
+
+    font-size:14px;
+
+}
+.az-btn-md{
+
+    min-height:48px;
+
+}
+.az-btn-lg{
+
+    min-height:60px;
+
+    padding:16px 30px;
+
+    font-size:18px;
+
+}
+.az-btn-primary{
+
+    background:var(--az-primary);
+
+}
+.az-btn-accent{
+
+    background:var(--az-accent);
+
+}
+.az-btn-success{
+
+    background:var(--az-success);
+
+}
+.az-btn-danger{
+
+    background:var(--az-danger);
+
+}
+.az-btn-warning{
+
+    background:var(--az-warning);
+
+}
+.az-btn-info{
+
+    background:var(--az-info);
+
+}
+.az-btn-secondary{
+
+    background:var(--az-secondary);
+
+}
+.az-btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--az-primary);
+
+    color:var(--az-primary);
+
+}
+
+.az-btn-outline:hover{
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+}
+.az-btn-ghost{
+
+    background:transparent;
+
+    color:var(--az-primary);
+
+    box-shadow:none;
+
+}
+
+.az-btn-ghost:hover{
+
+    background:rgba(0,0,0,.05);
+
+}
+.az-btn-glass{
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    color:var(--az-primary);
+
+}
+.az-btn-gradient{
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        var(--az-primary),
+
+        var(--az-accent)
+
+    );
+
+}
+.az-btn-glow{
+
+    box-shadow:
+
+        0 0 18px rgba(201,162,39,.45);
+
+}
+.az-btn-round{
+
+    border-radius:999px;
+
+}
+.az-btn-square{
+
+    border-radius:var(--az-radius-sm);
+
+}
+.az-btn-icon{
+
+    width:48px;
+
+    padding:0;
+
+}
+.az-btn-icon-lg{
+
+    width:60px;
+
+    height:60px;
+
+}
+.az-btn-loading{
+
+    pointer-events:none;
+
+    opacity:.8;
+
+}
+.az-spinner{
+
+    width:18px;
+
+    height:18px;
+
+    border:2px solid rgba(255,255,255,.4);
+
+    border-top-color:#fff;
+
+    border-radius:50%;
+
+    animation:az-spin .8s linear infinite;
+
+}
+@keyframes az-spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+.az-btn-ripple{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+.az-btn-float{
+
+    position:fixed;
+
+    bottom:30px;
+
+    left:30px;
+
+    border-radius:50%;
+
+    width:60px;
+
+    height:60px;
+
+}
+.az-btn-block{
+
+    width:100%;
+
+}
+.az-btn-group{
+
+    display:flex;
+
+    gap:10px;
+
+}
+.az-btn:focus-visible{
+
+    outline:none;
+
+    box-shadow:
+
+        0 0 0 4px rgba(201,162,39,.25);
+
+}

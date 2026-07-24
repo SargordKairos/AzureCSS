@@ -1,0 +1,206 @@
+/*=========================================
+            Azure CSS v1.0
+
+              Dropdown
+==========================================*/
+.az-dropdown{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+.az-dropdown-trigger{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:10px;
+
+    min-height:48px;
+
+    padding:0 var(--az-space-3);
+
+    border:1px solid var(--az-border);
+
+    border-radius:var(--az-radius-md);
+
+    background:var(--az-surface);
+
+    color:var(--az-text);
+
+    cursor:pointer;
+
+    transition:var(--az-transition);
+
+}
+.az-dropdown-trigger:hover{
+
+    border-color:var(--az-accent);
+
+}
+.az-dropdown-menu{
+
+    position:absolute;
+
+    top:calc(100% + 8px);
+
+    right:0;
+
+    min-width:220px;
+
+    background:var(--az-surface);
+
+    border:1px solid var(--az-border);
+
+    border-radius:var(--az-radius-md);
+
+    box-shadow:var(--az-shadow-md);
+
+    overflow:hidden;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(-10px);
+
+    transition:var(--az-transition);
+
+    z-index:999;
+
+}
+.az-dropdown.active
+
+.az-dropdown-menu{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+.az-dropdown-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 18px;
+
+    cursor:pointer;
+
+    transition:var(--az-transition);
+
+}
+.az-dropdown-item:hover{
+
+    background:rgba(0,0,0,.05);
+
+}
+.az-dropdown-item.active{
+
+    background:rgba(201,162,39,.15);
+
+    color:var(--az-accent);
+
+}
+.az-dropdown-item.disabled{
+
+    opacity:.5;
+
+    pointer-events:none;
+
+}
+.az-dropdown-divider{
+
+    height:1px;
+
+    background:var(--az-border);
+
+}
+.az-dropdown-icon{
+
+    width:18px;
+
+    height:18px;
+
+}
+.az-dropdown-arrow{
+
+    transition:300ms;
+
+}
+.az-dropdown.active
+
+.az-dropdown-arrow{
+
+    transform:rotate(180deg);
+
+}
+.az-dropdown-sm
+
+.az-dropdown-trigger{
+
+    min-height:36px;
+
+}
+.az-dropdown-lg
+
+.az-dropdown-trigger{
+
+    min-height:60px;
+
+}
+.az-dropdown-glass
+
+.az-dropdown-menu{
+
+    background:rgba(255,255,255,.45);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-dropdown-outline
+
+.az-dropdown-trigger{
+
+    background:transparent;
+
+}
+.az-dropdown-round
+
+.az-dropdown-trigger{
+
+    border-radius:999px;
+
+}
+.az-dropdown-fade
+
+.az-dropdown-menu{
+
+    transition:
+
+        opacity .3s,
+
+        transform .3s;
+
+}
+.az-dropdown-block{
+
+    width:100%;
+
+}
+.az-dropdown-block
+
+.az-dropdown-trigger{
+
+    width:100%;
+
+}

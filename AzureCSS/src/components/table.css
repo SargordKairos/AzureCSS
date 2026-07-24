@@ -1,0 +1,172 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Table
+==========================================*/
+.az-table{
+
+    width:100%;
+
+    overflow-x:auto;
+
+}
+.az-table-element{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:var(--az-surface);
+
+    color:var(--az-text);
+
+}
+.az-table-head{
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+}
+.az-table-row{
+
+    transition:var(--az-transition);
+
+}
+.az-table-row:hover{
+
+    background:rgba(0,0,0,.04);
+
+}
+.az-table-cell{
+
+    padding:16px;
+
+    border-bottom:1px solid var(--az-border);
+
+    text-align:right;
+
+}
+.az-table-header{
+
+    padding:18px;
+
+    font-weight:700;
+
+    text-align:right;
+
+}
+.az-table-striped
+
+.az-table-row:nth-child(even){
+
+    background:rgba(0,0,0,.025);
+
+}
+.az-table-bordered
+
+.az-table-cell,
+
+.az-table-bordered
+
+.az-table-header{
+
+    border:1px solid var(--az-border);
+
+}
+.az-table-borderless
+
+.az-table-cell,
+
+.az-table-borderless
+
+.az-table-header{
+
+    border:none;
+
+}
+.az-table-compact
+
+.az-table-cell,
+
+.az-table-compact
+
+.az-table-header{
+
+    padding:10px;
+
+}
+.az-table-large
+
+.az-table-cell,
+
+.az-table-large
+
+.az-table-header{
+
+    padding:22px;
+
+}
+.az-table-round{
+
+    border-radius:var(--az-radius-lg);
+
+    overflow:hidden;
+
+}
+.az-table-shadow{
+
+    box-shadow:var(--az-shadow-md);
+
+}
+.az-table-glass{
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-table-fixed
+
+.az-table-head{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1;
+
+}
+.az-table-selected{
+
+    background:rgba(201,162,39,.15);
+
+}
+.az-table-success{
+
+    background:rgba(46,204,113,.15);
+
+}
+.az-table-danger{
+
+    background:rgba(231,76,60,.15);
+
+}
+.az-table-warning{
+
+    background:rgba(243,156,18,.15);
+
+}
+@media(max-width:768px){
+
+    .az-table-cell,
+
+    .az-table-header{
+
+        padding:12px;
+
+        font-size:14px;
+
+    }
+
+}

@@ -1,0 +1,246 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Typography
+==========================================*/
+.az-display{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    color:var(--az-primary);
+
+}
+.az-h1,
+h1{
+
+    font-size:var(--az-font-h1);
+
+    font-weight:700;
+
+    line-height:1.25;
+
+    margin-bottom:var(--az-space-4);
+
+}
+.az-h2,
+h2{
+
+    font-size:var(--az-font-h2);
+
+    font-weight:700;
+
+    margin-bottom:var(--az-space-3);
+
+}
+.az-h3,
+h3{
+
+    font-size:var(--az-font-h3);
+
+    font-weight:600;
+
+    margin-bottom:var(--az-space-2);
+
+}
+.az-text,
+p{
+
+    font-size:var(--az-font-body);
+
+    color:var(--az-text);
+
+    line-height:1.8;
+
+}
+.az-small{
+
+    font-size:var(--az-font-small);
+
+    color:var(--az-text-muted);
+
+}
+.az-lead{
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    color:var(--az-text-muted);
+
+}
+.az-bold{
+
+    font-weight:700;
+
+}
+.az-light{
+
+    font-weight:300;
+
+}
+.az-italic{
+
+    font-style:italic;
+
+}
+.az-underline{
+
+    text-decoration:underline;
+
+}
+.az-text-primary{
+
+    color:var(--az-primary);
+
+}
+
+.az-text-secondary{
+
+    color:var(--az-secondary);
+
+}
+
+.az-text-accent{
+
+    color:var(--az-accent);
+
+}
+
+.az-text-success{
+
+    color:var(--az-success);
+
+}
+
+.az-text-danger{
+
+    color:var(--az-danger);
+
+}
+
+.az-text-warning{
+
+    color:var(--az-warning);
+
+}
+
+.az-text-info{
+
+    color:var(--az-info);
+
+}
+.az-text-center{
+
+    text-align:center;
+
+}
+
+.az-text-right{
+
+    text-align:right;
+
+}
+
+.az-text-left{
+
+    text-align:left;
+
+}
+
+.az-text-justify{
+
+    text-align:justify;
+
+}
+.az-uppercase{
+
+    text-transform:uppercase;
+
+}
+
+.az-lowercase{
+
+    text-transform:lowercase;
+
+}
+
+.az-capitalize{
+
+    text-transform:capitalize;
+
+}
+.az-line-2{
+
+    display:-webkit-box;
+
+    -webkit-box-orient:vertical;
+
+    -webkit-line-clamp:2;
+
+    overflow:hidden;
+
+}
+.az-line-3{
+
+    display:-webkit-box;
+
+    -webkit-box-orient:vertical;
+
+    -webkit-line-clamp:3;
+
+    overflow:hidden;
+
+}
+.az-gradient-text{
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        var(--az-primary),
+
+        var(--az-accent)
+
+    );
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+}
+.az-text-shadow{
+
+    text-shadow:
+
+    0 2px 8px rgba(0,0,0,.15);
+
+}
+.az-no-select{
+
+    user-select:none;
+
+}
+.az-link{
+
+    color:var(--az-accent);
+
+    transition:var(--az-transition);
+
+}
+
+.az-link:hover{
+
+    color:var(--az-primary);
+
+}
+.az-reading{
+
+    max-width:75ch;
+
+}

@@ -1,0 +1,8 @@
+{
+  "name": "azure-css",
+  "version": "1.0.0",
+  "description": "Modern CSS Framework",
+  "scripts": {
+    "build": "node build.js"
+  }
+}

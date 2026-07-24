@@ -1,0 +1,166 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Search
+==========================================*/
+.az-search{
+
+    position:relative;
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+}
+.az-search-input{
+
+    width:100%;
+
+    padding-left:56px;
+
+}
+.az-search-icon{
+
+    position:absolute;
+
+    left:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:20px;
+
+    height:20px;
+
+    color:var(--az-text-muted);
+
+    pointer-events:none;
+
+}
+.az-search-button{
+
+    position:absolute;
+
+    right:8px;
+
+    height:36px;
+
+    padding:0 18px;
+
+}
+.az-search-round
+
+.az-search-input{
+
+    border-radius:999px;
+
+}
+.az-search-glass
+
+.az-search-input{
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+}
+.az-search-filled
+
+.az-search-input{
+
+    background:#F4F6F8;
+
+}
+.az-search-borderless
+
+.az-search-input{
+
+    border:none;
+
+}
+.az-search-shadow
+
+.az-search-input{
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-search-lg
+
+.az-search-input{
+
+    min-height:60px;
+
+    font-size:18px;
+
+}
+.az-search-sm
+
+.az-search-input{
+
+    min-height:38px;
+
+    font-size:14px;
+
+}
+.az-search-loading{
+
+    pointer-events:none;
+
+    opacity:.7;
+
+}
+.az-search-suggestions{
+
+    position:absolute;
+
+    top:calc(100% + 8px);
+
+    width:100%;
+
+    background:var(--az-surface);
+
+    border:1px solid var(--az-border);
+
+    border-radius:var(--az-radius-md);
+
+    box-shadow:var(--az-shadow-md);
+
+    overflow:hidden;
+
+    display:none;
+
+}
+.az-search-suggestions.active{
+
+    display:block;
+
+}
+.az-search-item{
+
+    padding:14px 18px;
+
+    cursor:pointer;
+
+    transition:var(--az-transition);
+
+}
+.az-search-item:hover{
+
+    background:rgba(0,0,0,.05);
+
+}
+@media(max-width:768px){
+
+    .az-search-button{
+
+        display:none;
+
+    }
+
+}

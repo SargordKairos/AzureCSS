@@ -1,0 +1,105 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Bounce Animation
+==========================================*/
+@keyframes az-bounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    20%{
+
+        transform:translateY(-18px);
+
+    }
+
+    40%{
+
+        transform:translateY(0);
+
+    }
+
+    55%{
+
+        transform:translateY(-10px);
+
+    }
+
+    70%{
+
+        transform:translateY(0);
+
+    }
+
+    82%{
+
+        transform:translateY(-4px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+.az-bounce{
+
+    animation:
+        az-bounce
+        .8s
+        ease;
+
+}
+.az-bounce-infinite{
+
+    animation:
+        az-bounce
+        1s
+        ease
+        infinite;
+
+}
+.az-bounce-slow{
+
+    animation:
+        az-bounce
+        1.6s
+        ease;
+
+}
+.az-bounce-fast{
+
+    animation:
+        az-bounce
+        .45s
+        ease;
+
+}
+.az-hover-bounce{
+
+    transition:
+        transform var(--az-transition);
+
+}
+.az-hover-bounce:hover{
+
+    animation:
+        az-bounce
+        .8s
+        ease;
+
+}
+.az-click-bounce:active{
+
+    animation:
+        az-bounce
+        .35s
+        ease;
+
+}

@@ -1,0 +1,218 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Hero
+==========================================*/
+.az-hero{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+    background:var(--az-background);
+
+}
+.az-hero-container{
+
+    width:100%;
+
+    max-width:var(--az-container);
+
+    margin:0 auto;
+
+    padding:var(--az-space-7);
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:var(--az-space-7);
+
+    align-items:center;
+
+}
+.az-hero-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:var(--az-space-4);
+
+}
+.az-hero-title{
+
+    font-size:64px;
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    color:var(--az-primary);
+
+}
+.az-hero-subtitle{
+
+    font-size:22px;
+
+    color:var(--az-text-muted);
+
+    line-height:1.8;
+
+}
+.az-hero-actions{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:var(--az-space-3);
+
+}
+.az-hero-image{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+.az-hero-media{
+
+    width:100%;
+
+    max-width:520px;
+
+    height:auto;
+
+}
+.az-hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.15);
+
+}
+.az-hero-video{
+
+    position:absolute;
+
+    inset:0;
+
+    object-fit:cover;
+
+    width:100%;
+
+    height:100%;
+
+}
+.az-hero-gradient{
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        var(--az-primary),
+
+        var(--az-accent)
+
+    );
+
+}
+.az-hero-glass{
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.25);
+
+}
+.az-hero-center{
+
+    text-align:center;
+
+}
+.az-hero-fluid{
+
+    max-width:none;
+
+}
+.az-hero-reverse{
+
+    direction:ltr;
+
+}
+.az-hero-wave{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+}
+.az-hero-floating{
+
+    animation:azHeroFloat 4s ease-in-out infinite;
+
+}
+@keyframes azHeroFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+@media(max-width:992px){
+
+    .az-hero-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .az-hero-actions{
+
+        justify-content:center;
+
+    }
+
+    .az-hero-title{
+
+        font-size:46px;
+
+    }
+
+}

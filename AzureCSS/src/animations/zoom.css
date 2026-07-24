@@ -1,0 +1,83 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Zoom Animation
+==========================================*/
+
+@keyframes az-zoom-in{
+
+    from{
+
+        opacity:0;
+        transform:scale(.5);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes az-zoom-out{
+
+    from{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+    to{
+
+        opacity:0;
+        transform:scale(.5);
+
+    }
+
+}
+
+.az-zoom-in{
+
+    animation:az-zoom-in .5s ease;
+
+}
+
+.az-zoom-out{
+
+    animation:az-zoom-out .5s ease;
+
+}
+
+.az-zoom-in-slow{
+
+    animation:az-zoom-in 1s ease;
+
+}
+
+.az-zoom-in-fast{
+
+    animation:az-zoom-in .25s ease;
+
+}
+
+.az-hover-zoom{
+
+    transition:transform .25s ease;
+
+}
+
+.az-hover-zoom:hover{
+
+    transform:scale(1.08);
+
+}
+
+.az-click-zoom:active{
+
+    transform:scale(.95);
+
+}

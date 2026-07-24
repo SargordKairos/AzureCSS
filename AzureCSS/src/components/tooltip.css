@@ -1,0 +1,212 @@
+/*=========================================
+            Azure CSS v1.0
+
+              Tooltip
+==========================================*/
+.az-tooltip{
+
+    position:relative;
+
+    display:inline-flex;
+
+}
+.az-tooltip-content{
+
+    position:absolute;
+
+    padding:10px 14px;
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+    border-radius:var(--az-radius-md);
+
+    white-space:nowrap;
+
+    font-size:14px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:var(--az-transition);
+
+    pointer-events:none;
+
+    z-index:var(--az-z-tooltip);
+
+}
+.az-tooltip:hover
+
+.az-tooltip-content{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+.az-tooltip-top
+
+.az-tooltip-content{
+
+    bottom:calc(100% + 10px);
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+.az-tooltip-bottom
+
+.az-tooltip-content{
+
+    top:calc(100% + 10px);
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+.az-tooltip-left
+
+.az-tooltip-content{
+
+    right:calc(100% + 10px);
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+}
+.az-tooltip-right
+
+.az-tooltip-content{
+
+    left:calc(100% + 10px);
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+}
+.az-tooltip-arrow{
+
+    position:absolute;
+
+    width:10px;
+
+    height:10px;
+
+    background:inherit;
+
+    transform:rotate(45deg);
+
+}
+.az-tooltip-top
+
+.az-tooltip-arrow{
+
+    bottom:-5px;
+
+    left:50%;
+
+    margin-left:-5px;
+
+}
+.az-tooltip-bottom
+
+.az-tooltip-arrow{
+
+    top:-5px;
+
+    left:50%;
+
+    margin-left:-5px;
+
+}
+.az-tooltip-left
+
+.az-tooltip-arrow{
+
+    right:-5px;
+
+    top:50%;
+
+    margin-top:-5px;
+
+}
+.az-tooltip-right
+
+.az-tooltip-arrow{
+
+    left:-5px;
+
+    top:50%;
+
+    margin-top:-5px;
+
+}
+.az-tooltip-light
+
+.az-tooltip-content{
+
+    background:var(--az-surface);
+
+    color:var(--az-text);
+
+    border:1px solid var(--az-border);
+
+}
+.az-tooltip-glass
+
+.az-tooltip-content{
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(16px);
+
+}
+.az-tooltip-round
+
+.az-tooltip-content{
+
+    border-radius:999px;
+
+}
+.az-tooltip-shadow
+
+.az-tooltip-content{
+
+    box-shadow:var(--az-shadow-lg);
+
+}
+.az-tooltip-fade
+
+.az-tooltip-content{
+
+    transition:
+
+        opacity .25s,
+
+        transform .25s;
+
+}
+.az-tooltip-lg
+
+.az-tooltip-content{
+
+    font-size:16px;
+
+    padding:14px 18px;
+
+}
+.az-tooltip-sm
+
+.az-tooltip-content{
+
+    font-size:12px;
+
+    padding:6px 10px;
+
+}

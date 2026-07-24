@@ -1,0 +1,125 @@
+/*=========================================
+            Azure CSS v1.0
+
+            Slide Animation
+==========================================*/
+
+@keyframes az-slide-up{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes az-slide-down{
+
+    from{
+
+        opacity:0;
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes az-slide-left{
+
+    from{
+
+        opacity:0;
+        transform:translateX(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes az-slide-right{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+.az-slide-up{
+
+    animation:az-slide-up .6s ease;
+
+}
+
+.az-slide-down{
+
+    animation:az-slide-down .6s ease;
+
+}
+
+.az-slide-left{
+
+    animation:az-slide-left .6s ease;
+
+}
+
+.az-slide-right{
+
+    animation:az-slide-right .6s ease;
+
+}
+
+.az-hover-slide-up:hover{
+
+    animation:az-slide-up .45s ease;
+
+}
+
+.az-hover-slide-left:hover{
+
+    animation:az-slide-left .45s ease;
+
+}
+
+.az-hover-slide-right:hover{
+
+    animation:az-slide-right .45s ease;
+
+}
+
+.az-hover-slide-down:hover{
+
+    animation:az-slide-down .45s ease;
+
+}

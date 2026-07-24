@@ -1,0 +1,131 @@
+/*=========================================
+            Azure CSS v1.0
+
+             Stack Layout
+==========================================*/
+.az-stack{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+.az-stack-xs{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.az-stack-sm{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.az-stack-md{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+}
+
+.az-stack-lg{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:32px;
+
+}
+
+.az-stack-xl{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:48px;
+
+}
+.az-hstack{
+
+    display:flex;
+
+    flex-direction:row;
+
+    align-items:center;
+
+}
+.az-hstack-xs{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.az-hstack-sm{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.az-hstack-md{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:24px;
+
+}
+
+.az-hstack-lg{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:32px;
+
+}
+.az-stack-center{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+.az-stack-stretch{
+
+    align-items:stretch;
+
+}
+.az-stack-between{
+
+    justify-content:space-between;
+
+}
+

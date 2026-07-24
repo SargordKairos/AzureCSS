@@ -1,0 +1,196 @@
+/*=========================================
+            Azure CSS v1.0
+
+               Navbar
+==========================================*/
+.az-navbar{
+
+    position:relative;
+
+    width:100%;
+
+    background:var(--az-surface);
+
+    border-bottom:1px solid var(--az-border);
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-navbar-fixed{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:var(--az-z-navbar);
+
+}
+.az-navbar-sticky{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:var(--az-z-navbar);
+
+}
+.az-navbar-container{
+
+    max-width:var(--az-container);
+
+    margin:0 auto;
+
+    padding:0 var(--az-space-3);
+
+    min-height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+.az-navbar-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:var(--az-primary);
+
+}
+.az-navbar-brand{
+
+    white-space:nowrap;
+
+}
+.az-navbar-nav{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:var(--az-space-4);
+
+}
+.az-navbar-item{
+
+    display:flex;
+
+    align-items:center;
+
+    min-height:72px;
+
+}
+.az-navbar-link{
+
+    color:var(--az-text);
+
+    font-weight:600;
+
+    transition:var(--az-transition);
+
+}
+.az-navbar-link:hover{
+
+    color:var(--az-accent);
+
+}
+.az-navbar-link-active{
+
+    color:var(--az-primary);
+
+}
+.az-navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:var(--az-space-3);
+
+}
+.az-navbar-divider{
+
+    width:1px;
+
+    height:28px;
+
+    background:var(--az-border);
+
+}
+.az-navbar-search{
+
+    width:320px;
+
+}
+.az-navbar-glass{
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(20px);
+
+}
+.az-navbar-dark{
+
+    background:var(--az-primary);
+
+}
+.az-navbar-dark
+
+.az-navbar-link,
+
+.az-navbar-dark
+
+.az-navbar-logo{
+
+    color:var(--az-white);
+
+}
+.az-navbar-toggle{
+
+    display:none;
+
+    width:48px;
+
+    height:48px;
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+}
+@media(max-width:992px){
+
+    .az-navbar-nav{
+
+        display:none;
+
+    }
+
+    .az-navbar-toggle{
+
+        display:flex;
+
+    }
+
+    .az-navbar-search{
+
+        display:none;
+
+    }
+
+}

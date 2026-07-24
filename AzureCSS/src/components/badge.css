@@ -1,0 +1,213 @@
+/*=========================================
+            Azure CSS v1.0
+
+                Badge
+==========================================*/
+.az-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    min-height:28px;
+
+    padding:6px 12px;
+
+    border-radius:var(--az-radius-round);
+
+    background:var(--az-primary);
+
+    color:var(--az-white);
+
+    font-size:13px;
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+    transition:var(--az-transition);
+
+}
+.az-badge:hover{
+
+    transform:translateY(-2px);
+
+}
+.az-badge-sm{
+
+    min-height:22px;
+
+    padding:4px 10px;
+
+    font-size:12px;
+
+}
+.az-badge-md{
+
+    min-height:28px;
+
+}
+.az-badge-lg{
+
+    min-height:36px;
+
+    padding:8px 16px;
+
+    font-size:15px;
+
+}
+.az-badge-primary{
+
+    background:var(--az-primary);
+
+}
+.az-badge-accent{
+
+    background:var(--az-accent);
+
+}
+.az-badge-success{
+
+    background:var(--az-success);
+
+}
+.az-badge-danger{
+
+    background:var(--az-danger);
+
+}
+.az-badge-warning{
+
+    background:var(--az-warning);
+
+}
+.az-badge-info{
+
+    background:var(--az-info);
+
+}
+.az-badge-secondary{
+
+    background:var(--az-secondary);
+
+}
+.az-badge-outline{
+
+    background:transparent;
+
+    border:1px solid var(--az-border);
+
+    color:var(--az-text);
+
+}
+.az-badge-glass{
+
+    background:
+
+        rgba(255,255,255,.55);
+
+    backdrop-filter:blur(18px);
+
+    color:var(--az-primary);
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+.az-badge-dot{
+
+    width:12px;
+
+    height:12px;
+
+    padding:0;
+
+    border-radius:50%;
+
+}
+.az-badge-square{
+
+    border-radius:var(--az-radius-sm);
+
+}
+.az-badge-shadow{
+
+    box-shadow:var(--az-shadow-sm);
+
+}
+.az-badge-glow{
+
+    box-shadow:
+
+        0 0 12px currentColor;
+
+}
+.az-badge-gradient{
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        var(--az-primary),
+
+        var(--az-accent)
+
+    );
+
+}
+.az-badge-icon{
+
+    width:16px;
+
+    height:16px;
+
+}
+.az-badge-disabled{
+
+    opacity:.45;
+
+    pointer-events:none;
+
+}
+.az-badge-pulse{
+
+    animation:
+
+        az-badge-pulse 2s infinite;
+
+}
+@keyframes az-badge-pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+.az-badge-notification{
+
+    position:absolute;
+
+    top:-6px;
+
+    left:-6px;
+
+}

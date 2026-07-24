@@ -1,0 +1,166 @@
+/*=========================================
+            Azure CSS v1.0
+
+          Margin Utilities
+==========================================*/
+.az-m-0{margin:0;}
+.az-m-1{margin:4px;}
+.az-m-2{margin:8px;}
+.az-m-3{margin:12px;}
+.az-m-4{margin:16px;}
+.az-m-5{margin:20px;}
+.az-m-6{margin:24px;}
+.az-m-7{margin:32px;}
+.az-m-8{margin:40px;}
+.az-m-9{margin:48px;}
+.az-m-10{margin:64px;}
+.az-mt-0{margin-top:0;}
+.az-mt-1{margin-top:4px;}
+.az-mt-2{margin-top:8px;}
+.az-mt-3{margin-top:12px;}
+.az-mt-4{margin-top:16px;}
+.az-mt-5{margin-top:20px;}
+.az-mt-6{margin-top:24px;}
+.az-mt-7{margin-top:32px;}
+.az-mt-8{margin-top:40px;}
+.az-mt-9{margin-top:48px;}
+.az-mt-10{margin-top:64px;}
+.az-mb-0{margin-bottom:0;}
+.az-mb-1{margin-bottom:4px;}
+.az-mb-2{margin-bottom:8px;}
+.az-mb-3{margin-bottom:12px;}
+.az-mb-4{margin-bottom:16px;}
+.az-mb-5{margin-bottom:20px;}
+.az-mb-6{margin-bottom:24px;}
+.az-mb-7{margin-bottom:32px;}
+.az-mb-8{margin-bottom:40px;}
+.az-mb-9{margin-bottom:48px;}
+.az-mb-10{margin-bottom:64px;}
+.az-ml-0{margin-left:0;}
+.az-ml-1{margin-left:4px;}
+.az-ml-2{margin-left:8px;}
+.az-ml-3{margin-left:12px;}
+.az-ml-4{margin-left:16px;}
+.az-ml-5{margin-left:20px;}
+.az-ml-6{margin-left:24px;}
+.az-ml-7{margin-left:32px;}
+.az-ml-8{margin-left:40px;}
+.az-ml-9{margin-left:48px;}
+.az-ml-10{margin-left:64px;}
+.az-mr-0{margin-right:0;}
+.az-mr-1{margin-right:4px;}
+.az-mr-2{margin-right:8px;}
+.az-mr-3{margin-right:12px;}
+.az-mr-4{margin-right:16px;}
+.az-mr-5{margin-right:20px;}
+.az-mr-6{margin-right:24px;}
+.az-mr-7{margin-right:32px;}
+.az-mr-8{margin-right:40px;}
+.az-mr-9{margin-right:48px;}
+.az-mr-10{margin-right:64px;}
+.az-mx-0{
+
+    margin-left:0;
+    margin-right:0;
+
+}
+
+.az-mx-1{
+
+    margin-left:4px;
+    margin-right:4px;
+
+}
+
+.az-mx-2{
+
+    margin-left:8px;
+    margin-right:8px;
+
+}
+
+.az-mx-3{
+
+    margin-left:12px;
+    margin-right:12px;
+
+}
+
+.az-mx-4{
+
+    margin-left:16px;
+    margin-right:16px;
+
+}
+
+.az-mx-5{
+
+    margin-left:20px;
+    margin-right:20px;
+
+}
+.az-my-0{
+
+    margin-top:0;
+    margin-bottom:0;
+
+}
+
+.az-my-1{
+
+    margin-top:4px;
+    margin-bottom:4px;
+
+}
+
+.az-my-2{
+
+    margin-top:8px;
+    margin-bottom:8px;
+
+}
+
+.az-my-3{
+
+    margin-top:12px;
+    margin-bottom:12px;
+
+}
+
+.az-my-4{
+
+    margin-top:16px;
+    margin-bottom:16px;
+
+}
+
+.az-my-5{
+
+    margin-top:20px;
+    margin-bottom:20px;
+
+}
+.az-m-auto{
+
+    margin:auto;
+
+}
+
+.az-ml-auto{
+
+    margin-left:auto;
+
+}
+
+.az-mr-auto{
+
+    margin-right:auto;
+
+}
+
+.az-mx-auto{
+
+    margin-left:auto;
+    margin-right:auto;
+
+}
